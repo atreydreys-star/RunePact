@@ -1,43 +1,37 @@
-# RunePact addon interface / Интерфейс аддона
+# RunePact Windows application / Приложение RunePact
 
-Version / Версия: 1.27.5.
+[Download / Скачать](https://github.com/atreydreys-star/RunePact/releases/latest) · [Project / Главная](../../README.md)
 
-Images rendered from the actual addon interface with sample groups and applications, without the WoW game background.
-Изображения построены по интерфейсу аддона с примерами групп и заявок, без игрового фона WoW.
+Native captures of the RunePact 1.27.5 Windows application. Names and applicant data are examples.
 
-## English
+Снимки окон приложения RunePact 1.27.5 для Windows. Имена и заявки приведены для примера.
 
-### Dungeon search and filters
+## English interface
 
-![Dungeon search and filters](RunePact-Addon-EN-01-Search.png)
+### Mythic+ recruitment and player analytics
 
-### Group recruitment and joint applications
+![Mythic+ recruitment and player analytics](RunePact-App-EN-01-MythicPlus.png)
 
-![Group recruitment and joint applications](RunePact-Addon-EN-02-Recruitment.png)
+### Raid recruitment, role targets and roster
 
-### Raid recruitment: roles, item level and rating
+![Raid recruitment, role targets and roster](RunePact-App-EN-02-Raid.png)
 
-![Raid recruitment: roles, item level and rating](RunePact-Addon-EN-03-Raid.png)
+### Compact mode
 
-### Addon animation settings
+![Compact mode](RunePact-App-EN-03-Compact.png)
 
-![Addon animation settings](RunePact-Addon-EN-04-Animation-Settings.png)
 
-## Русский
+## Русский интерфейс
 
-### Поиск подземелий и фильтры
+### Сбор Mythic+ и аналитика игрока
 
-![Поиск подземелий и фильтры](RunePact-Addon-RU-01-Search.png)
+![Сбор Mythic+ и аналитика игрока](RunePact-App-RU-01-MythicPlus.png)
 
-### Сбор группы и совместные заявки
+### Сбор рейда, нужные роли и состав
 
-![Сбор группы и совместные заявки](RunePact-Addon-RU-02-Recruitment.png)
+![Сбор рейда, нужные роли и состав](RunePact-App-RU-02-Raid.png)
 
-### Сбор рейда: роли, уровень предметов и рейтинг
+### Компактный режим
 
-![Сбор рейда: роли, уровень предметов и рейтинг](RunePact-Addon-RU-03-Raid.png)
-
-### Настройки анимаций аддона
-
-![Настройки анимаций аддона](RunePact-Addon-RU-04-Animation-Settings.png)
+![Компактный режим](RunePact-App-RU-03-Compact.png)
 

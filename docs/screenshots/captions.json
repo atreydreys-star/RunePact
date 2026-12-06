@@ -1,42 +1,56 @@
-[
-  {
-    "file": "RunePact-Addon-RU-01-Search.png",
-    "language": "ru",
-    "title": "Поиск подземелий и фильтры"
-  },
-  {
-    "file": "RunePact-Addon-RU-02-Recruitment.png",
-    "language": "ru",
-    "title": "Сбор группы и совместные заявки"
-  },
-  {
-    "file": "RunePact-Addon-RU-03-Raid.png",
-    "language": "ru",
-    "title": "Сбор рейда: роли, уровень предметов и рейтинг"
-  },
-  {
-    "file": "RunePact-Addon-RU-04-Animation-Settings.png",
-    "language": "ru",
-    "title": "Настройки анимаций аддона"
-  },
-  {
-    "file": "RunePact-Addon-EN-01-Search.png",
-    "language": "en",
-    "title": "Dungeon search and filters"
-  },
-  {
-    "file": "RunePact-Addon-EN-02-Recruitment.png",
-    "language": "en",
-    "title": "Group recruitment and joint applications"
-  },
-  {
-    "file": "RunePact-Addon-EN-03-Raid.png",
-    "language": "en",
-    "title": "Raid recruitment: roles, item level and rating"
-  },
-  {
-    "file": "RunePact-Addon-EN-04-Animation-Settings.png",
-    "language": "en",
-    "title": "Addon animation settings"
-  }
-]
+{
+  "product": "RunePact Windows application",
+  "version": "1.27.5",
+  "capture": "native Windows Forms",
+  "sampleApplicantData": true,
+  "images": [
+    {
+      "file": "RunePact-App-EN-01-MythicPlus.png",
+      "language": "en",
+      "caption": "Mythic+ recruitment and player analytics",
+      "width": 1440,
+      "height": 860,
+      "sha256": "6d7d873fda4d60d1ac1d121d16bb175ee1ed45551b30c4a7162cd5f8ad79c139"
+    },
+    {
+      "file": "RunePact-App-EN-02-Raid.png",
+      "language": "en",
+      "caption": "Raid recruitment, role targets and roster",
+      "width": 1440,
+      "height": 860,
+      "sha256": "631dd1d006986f71bc336f2a250949a28c9492a3ff71ac078b8821b8871fd47c"
+    },
+    {
+      "file": "RunePact-App-EN-03-Compact.png",
+      "language": "en",
+      "caption": "Compact mode",
+      "width": 1320,
+      "height": 780,
+      "sha256": "9867b34085b94afedf4511bc9615a35a697fe8b88b1e429311ed341f35771291"
+    },
+    {
+      "file": "RunePact-App-RU-01-MythicPlus.png",
+      "language": "ru",
+      "caption": "Сбор Mythic+ и аналитика игрока",
+      "width": 1440,
+      "height": 860,
+      "sha256": "69a101dcaaf022c2b98fea6b428f285a8ab1d0cf700fffb30ba74e4f554c9af3"
+    },
+    {
+      "file": "RunePact-App-RU-02-Raid.png",
+      "language": "ru",
+      "caption": "Сбор рейда, нужные роли и состав",
+      "width": 1440,
+      "height": 860,
+      "sha256": "4babee08d3720082d354e998e3f5b1baddd1b7226d94a6b80003868eaad104d2"
+    },
+    {
+      "file": "RunePact-App-RU-03-Compact.png",
+      "language": "ru",
+      "caption": "Компактный режим",
+      "width": 1320,
+      "height": 780,
+      "sha256": "55ed99ee5464fd655b15857d1bc3b0baa87b42827d20d597a1d857123d07d5bb"
+    }
+  ]
+}

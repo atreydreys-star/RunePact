@@ -1,16 +1,18 @@
 # RunePact
-RunePact — приложение и аддон для поиска и сбора групп World of Warcraft. Официальные выпуски и обновления.
+RunePact — приложение Windows и аддон для поиска и сбора групп World of Warcraft. Официальные выпуски и обновления.
 
-RunePact is a World of Warcraft group search and recruitment addon with an optional Windows companion.
+RunePact is a Windows companion and World of Warcraft addon for group recruitment, player analytics, and raid composition.
 
-[Скачать / Download](https://github.com/atreydreys-star/RunePact/releases/latest) · [Галерея RU / EN](docs/screenshots/README.md)
+[Скачать / Download](https://github.com/atreydreys-star/RunePact/releases/latest) · [Приложение: галерея RU / EN](docs/screenshots/README.md)
 
-## English interface
+## Windows application — English
 
-![RunePact addon — English dungeon search](docs/screenshots/RunePact-Addon-EN-01-Search.png)
+![RunePact Windows — Mythic+ recruitment and player analytics in English](docs/screenshots/RunePact-App-EN-01-MythicPlus.png)
 
-## Русский интерфейс
+## Приложение Windows — русский интерфейс
 
-![RunePact — поиск подземелий на русском](docs/screenshots/RunePact-Addon-RU-01-Search.png)
+![RunePact Windows — сбор Mythic+ и аналитика игрока на русском](docs/screenshots/RunePact-App-RU-01-MythicPlus.png)
 
-Полная галерея поиска, сбора групп и рейдов и настроек: [RU / EN](docs/screenshots/README.md).
+Сбор Mythic+, рейдов и компактный режим: [полная галерея приложения RU / EN](docs/screenshots/README.md).
+
+На снимках — интерфейс приложения RunePact 1.27.5. Имена и заявки приведены для примера. / Captured from the RunePact 1.27.5 Windows application; names and applicant data are examples.
